@@ -51,7 +51,7 @@ export default function AdminDashboardPage() {
     showPercentage: true,
     showGrade: true,
     showOverall: true,
-    activeTerm: 'Mid-term Examination',
+    activeTerm: 'Final Examination',
     availableTerms: ['Mid-term Examination', 'Final Examination'],
   });
   const [savingSettings, setSavingSettings] = useState(false);
@@ -65,6 +65,7 @@ export default function AdminDashboardPage() {
 
   // Edit Student Modal state
   const [editingStudent, setEditingStudent] = useState<StudentRecord | null>(null);
+  const [editingTerm, setEditingTerm] = useState<string>('Final Examination');
   const [saveSuccess, setSaveSuccess] = useState(false);
 
   // Add Student Modal state
@@ -150,9 +151,43 @@ export default function AdminDashboardPage() {
     return 'F';
   };
 
+  const getStudentTermData = (s: StudentRecord, termName: string) => {
+    return (
+      (s.terms && s.terms[termName]) || {
+        subjects: s.subjects,
+        overall: s.overall,
+      }
+    );
+  };
+
+  const applyTermUpdates = (
+    student: StudentRecord,
+    termName: string,
+    subjects: SubjectResult[],
+    overall: StudentRecord['overall']
+  ): StudentRecord => {
+    const nextTerms = {
+      ...(student.terms || {}),
+      [termName]: { subjects, overall },
+    };
+    if (termName === 'Mid-term Examination') {
+      return {
+        ...student,
+        subjects,
+        overall,
+        terms: nextTerms,
+      };
+    }
+    return {
+      ...student,
+      terms: nextTerms,
+    };
+  };
+
   const handleSubjectMarkChange = (idx: number, markVal: string) => {
     if (!editingStudent) return;
-    const subs = [...editingStudent.subjects];
+    const termData = getStudentTermData(editingStudent, editingTerm);
+    const subs = termData.subjects.map((item) => ({ ...item }));
     const sub = { ...subs[idx] };
     sub.mark = markVal;
 
@@ -164,8 +199,8 @@ export default function AdminDashboardPage() {
       sub.is_absent = false;
     } else if (markVal.toLowerCase().includes('abs')) {
       sub.mark = 'Absent';
-      sub.percentage = '-';
-      sub.grade = '-';
+      sub.percentage = null;
+      sub.grade = null;
       sub.is_absent = true;
     }
 
@@ -173,32 +208,46 @@ export default function AdminDashboardPage() {
 
     // Recalculate overall total
     let total = 0;
-    let hasAbs = false;
+    let absCount = 0;
     for (const s of subs) {
       const m = parseFloat(String(s.mark));
       if (!isNaN(m)) {
         total += m;
       } else if (s.is_absent) {
-        hasAbs = true;
+        absCount += 1;
       }
     }
 
-    const maxTotal = editingStudent.overall.max_total || 120;
-    const overallPct = Math.round((total / maxTotal) * 100);
+    const maxTotal = termData.overall.max_total || 120;
+    let updatedOverall: StudentRecord['overall'];
+    if (absCount === subs.length) {
+      updatedOverall = {
+        ...termData.overall,
+        total_marks: 'Absent',
+        percentage: null,
+        grade: null,
+        is_absent: true,
+      };
+    } else if (absCount > 0) {
+      updatedOverall = {
+        ...termData.overall,
+        total_marks: 'Not Available',
+        percentage: null,
+        grade: null,
+        is_absent: false,
+      };
+    } else {
+      const overallPct = Math.round((total / maxTotal) * 100);
+      updatedOverall = {
+        ...termData.overall,
+        total_marks: String(total),
+        percentage: `${overallPct}%`,
+        grade: calculateGradeFromPercent(overallPct),
+        is_absent: false,
+      };
+    }
 
-    const updatedOverall = {
-      ...editingStudent.overall,
-      total_marks: hasAbs && total === 0 ? 'Absent' : String(total),
-      percentage: hasAbs && total === 0 ? '-' : `${overallPct}%`,
-      grade: hasAbs && total === 0 ? '-' : calculateGradeFromPercent(overallPct),
-      is_absent: hasAbs && total === 0,
-    };
-
-    setEditingStudent({
-      ...editingStudent,
-      subjects: subs,
-      overall: updatedOverall,
-    });
+    setEditingStudent(applyTermUpdates(editingStudent, editingTerm, subs, updatedOverall));
   };
 
   const handleSaveStudent = async () => {
@@ -302,6 +351,23 @@ export default function AdminDashboardPage() {
     }
   };
 
+  // Dynamic duplicate groups computed directly from current student database
+  const duplicateGroups = Object.entries(
+    students.reduce<Record<string, StudentRecord[]>>((acc, s) => {
+      if (!s.login_code) return acc;
+      if (!acc[s.login_code]) acc[s.login_code] = [];
+      acc[s.login_code].push(s);
+      return acc;
+    }, {})
+  )
+    .filter(([, group]) => group.length > 1)
+    .sort(([a], [b]) => a.localeCompare(b));
+
+  const activeTermAbsentCount = students.filter((s) => {
+    const ov = getStudentTermData(s, displaySettings.activeTerm).overall;
+    return ov.is_absent || ov.total_marks === 'Absent';
+  }).length;
+
   // Filtered Students list
   const filteredStudents = students.filter((s) => {
     const matchesSearch =
@@ -314,7 +380,8 @@ export default function AdminDashboardPage() {
 
     let matchesStatus = true;
     if (statusFilter === 'absent') {
-      matchesStatus = s.overall.is_absent || s.overall.total_marks === 'Absent';
+      const ov = getStudentTermData(s, displaySettings.activeTerm).overall;
+      matchesStatus = ov.is_absent || ov.total_marks === 'Absent' || ov.total_marks === 'Not Available';
     } else if (statusFilter === 'duplicates') {
       matchesStatus = s.has_duplicate_code;
     }
@@ -547,7 +614,7 @@ export default function AdminDashboardPage() {
                 <span className="text-xs font-medium text-slate-400">Shared Codes (Collisions)</span>
                 <Copy className="w-4 h-4 text-amber-400" />
               </div>
-              <p className="text-2xl font-black text-amber-400">{stats.duplicateCodeCount}</p>
+              <p className="text-2xl font-black text-amber-400">{duplicateGroups.length}</p>
               <span className="text-[11px] text-slate-500">Safe DOB verified</span>
             </div>
 
@@ -556,8 +623,8 @@ export default function AdminDashboardPage() {
                 <span className="text-xs font-medium text-slate-400">Absent Students</span>
                 <AlertTriangle className="w-4 h-4 text-rose-400" />
               </div>
-              <p className="text-2xl font-black text-rose-400">{stats.absentCount}</p>
-              <span className="text-[11px] text-slate-500">Preserved as Absent</span>
+              <p className="text-2xl font-black text-rose-400">{activeTermAbsentCount}</p>
+              <span className="text-[11px] text-slate-500">{displaySettings.activeTerm}</span>
             </div>
 
             <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 col-span-2 lg:col-span-1">
@@ -606,7 +673,7 @@ export default function AdminDashboardPage() {
             }`}
           >
             <Copy className="w-4 h-4" />
-            <span>Duplicate Codes ({stats?.duplicateCodeCount || 0})</span>
+            <span>Duplicate Codes ({duplicateGroups.length})</span>
           </button>
 
           <button
@@ -646,7 +713,7 @@ export default function AdminDashboardPage() {
                 >
                   <option value="All">All Years</option>
                   <option value="Year 1">Year 1</option>
-                  <option value="Year 2">Year 2 (Maths max 40)</option>
+                  <option value="Year 2">Year 2</option>
                   <option value="Year 3">Year 3</option>
                   <option value="Year 4">Year 4</option>
                 </select>
@@ -686,7 +753,9 @@ export default function AdminDashboardPage() {
                         </td>
                       </tr>
                     ) : (
-                      filteredStudents.map((s) => (
+                      filteredStudents.map((s) => {
+                        const ov = getStudentTermData(s, displaySettings.activeTerm).overall;
+                        return (
                         <tr key={s.id} className="hover:bg-slate-800/40 transition">
                           <td className="py-3 px-4">
                             <span className="font-bold text-white block capitalize">{s.name_en}</span>
@@ -709,40 +778,45 @@ export default function AdminDashboardPage() {
                             {s.name_ar || '—'}
                           </td>
                           <td className="py-3 px-4 font-semibold">
-                            {s.overall.is_absent ? (
+                            {ov.is_absent ? (
                               <span className="text-rose-400 font-bold">Absent</span>
+                            ) : ov.total_marks === 'Not Available' ? (
+                              <span className="text-amber-400 font-bold">Not Available</span>
                             ) : (
                               <span>
-                                {s.overall.total_marks} / {s.overall.max_total}{' '}
-                                <span className="text-slate-400 text-[11px]">({s.overall.percentage})</span>
+                                {ov.total_marks} / {ov.max_total}{' '}
+                                <span className="text-slate-400 text-[11px]">({ov.percentage})</span>
                               </span>
                             )}
                           </td>
                           <td className="py-3 px-4">
                             <span
                               className={`px-2 py-0.5 rounded text-[11px] font-black ${
-                                s.overall.grade === 'A*'
+                                ov.grade === 'A*'
                                   ? 'bg-emerald-500/20 text-emerald-400'
-                                  : s.overall.grade === 'A'
+                                  : ov.grade === 'A'
                                   ? 'bg-blue-500/20 text-blue-400'
-                                  : s.overall.grade === 'B'
+                                  : ov.grade === 'B'
                                   ? 'bg-cyan-500/20 text-cyan-400'
-                                  : s.overall.grade === 'C'
+                                  : ov.grade === 'C'
                                   ? 'bg-amber-500/20 text-amber-400'
-                                  : s.overall.grade === 'D'
+                                  : ov.grade === 'D'
                                   ? 'bg-orange-500/20 text-orange-400'
-                                  : s.overall.is_absent
+                                  : ov.is_absent || ov.total_marks === 'Not Available'
                                   ? 'bg-slate-800 text-slate-400'
                                   : 'bg-rose-500/20 text-rose-400'
                               }`}
                             >
-                              {s.overall.is_absent ? 'ABS' : s.overall.grade || 'N/A'}
+                              {ov.is_absent ? 'ABS' : ov.grade || 'N/A'}
                             </span>
                           </td>
                           <td className="py-3 px-4 text-right">
                             <div className="flex items-center justify-end gap-1.5">
                               <button
-                                onClick={() => setEditingStudent(s)}
+                                onClick={() => {
+                                  setEditingStudent(s);
+                                  setEditingTerm(displaySettings.activeTerm);
+                                }}
                                 className="inline-flex items-center gap-1 px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-200 rounded-lg text-xs font-semibold transition border border-slate-700"
                                 title="Edit Student"
                               >
@@ -761,7 +835,8 @@ export default function AdminDashboardPage() {
                             </div>
                           </td>
                         </tr>
-                      ))
+                        );
+                      })
                     )}
                   </tbody>
                 </table>
@@ -782,26 +857,26 @@ export default function AdminDashboardPage() {
               <div className="grid grid-cols-1 md:grid-cols-4 gap-3">
                 <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800">
                   <span className="text-xs text-slate-400 block font-bold">Year 1</span>
-                  <span className="text-lg font-black text-emerald-400">47 / 47 Matched (100%)</span>
-                  <span className="text-[11px] text-slate-500 block">Total Max: 120</span>
+                  <span className="text-lg font-black text-emerald-400">48 / 48 Matched (100%)</span>
+                  <span className="text-[11px] text-slate-500 block">Mid-term: 120 | Final: 120 (Sci 30)</span>
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800">
                   <span className="text-xs text-slate-400 block font-bold">Year 2</span>
-                  <span className="text-lg font-black text-emerald-400">44 / 45 Processed</span>
-                  <span className="text-[11px] text-slate-500 block">Maths Max: 40 | Total: 125</span>
+                  <span className="text-lg font-black text-emerald-400">44 / 44 Matched (100%)</span>
+                  <span className="text-[11px] text-slate-500 block">Mid-term: 125 | Final: 130</span>
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800">
                   <span className="text-xs text-slate-400 block font-bold">Year 3</span>
                   <span className="text-lg font-black text-emerald-400">46 / 46 Matched (100%)</span>
-                  <span className="text-[11px] text-slate-500 block">Total Max: 165</span>
+                  <span className="text-[11px] text-slate-500 block">Mid-term: 165 | Final: 240 (Maths 80)</span>
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800">
                   <span className="text-xs text-slate-400 block font-bold">Year 4</span>
                   <span className="text-lg font-black text-emerald-400">29 / 29 Matched (100%)</span>
-                  <span className="text-[11px] text-slate-500 block">Total Max: 230</span>
+                  <span className="text-[11px] text-slate-500 block">Mid-term: 230 | Final: 220</span>
                 </div>
               </div>
             </div>
@@ -849,66 +924,40 @@ export default function AdminDashboardPage() {
             </p>
 
             <div className="space-y-4">
-              {[
-                {
-                  code: 'ips@00485',
-                  students: [
-                    { name: 'Talia Khalid Saad Ahmad Hassan Al-Laban', year: 'Year 1', dob: '2020-02-26' },
-                    { name: 'Dana Mahmoud Mohammed Ahmed Salem Al-Masri', year: 'Year 1', dob: '2020-02-24' },
-                  ],
-                },
-                {
-                  code: 'ips@00461',
-                  students: [
-                    { name: 'Laila Ahmed Talaat Atiyah Hamid Rashid', year: 'Year 1', dob: '2020-02-14' },
-                    { name: 'Naya Mohammed Abdulrahman Ridwan Al-Sayed', year: 'Year 1', dob: '2020-04-10' },
-                  ],
-                },
-                {
-                  code: 'ips@01057',
-                  students: [
-                    { name: 'Hamza Ahmed Mahmoud Amer Ezzat Amer', year: 'Year 2', dob: '2018-01-04' },
-                    { name: 'Omar Muhammad Muhammad Fahmy Yahya Khalil', year: 'Year 4', dob: '2017-02-01' },
-                  ],
-                },
-                {
-                  code: 'ips@00156',
-                  students: [
-                    { name: 'Hamza Mohamed Ibrahim Tawfiq', year: 'Year 2', dob: '2019-06-30' },
-                    { name: 'Amr Muhammad Ahmed Essam Muhammad Al-Dweik', year: 'Year 4', dob: '2017-08-28' },
-                  ],
-                },
-                {
-                  code: 'ips@00046',
-                  students: [
-                    { name: 'Jamila Ahmed Magdy Mohamed Al-Saeed Mohamed', year: 'Year 2', dob: '2019-09-09' },
-                    { name: 'Karla Ahmed Yasser Samida', year: 'Year 2', dob: '2019-02-21' },
-                  ],
-                },
-              ].map((group, idx) => (
-                <div key={idx} className="p-4 rounded-xl bg-slate-950 border border-slate-800">
-                  <div className="flex items-center justify-between mb-3">
-                    <span className="font-mono text-sm font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20">
-                      {group.code}
-                    </span>
-                    <span className="text-xs text-slate-400 font-medium">Shared by 2 students</span>
-                  </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                    {group.students.map((st, i) => (
-                      <div key={i} className="p-3 rounded-lg bg-slate-900 border border-slate-800 text-xs">
-                        <div className="flex justify-between items-center mb-1">
-                          <span className="font-bold text-white">{st.name}</span>
-                          <span className="px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 text-[10px] font-bold">
-                            {st.year}
-                          </span>
-                        </div>
-                        <p className="text-slate-400 mt-1">Birth Date: <code className="text-slate-300 font-mono">{st.dob}</code></p>
-                      </div>
-                    ))}
-                  </div>
+              {duplicateGroups.length === 0 ? (
+                <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-400 text-center">
+                  No duplicate 5-digit login codes detected.
                 </div>
-              ))}
+              ) : (
+                duplicateGroups.map(([code, groupStudents]) => (
+                  <div key={code} className="p-4 rounded-xl bg-slate-950 border border-slate-800">
+                    <div className="flex items-center justify-between mb-3">
+                      <span className="font-mono text-sm font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-lg border border-amber-500/20">
+                        {code}
+                      </span>
+                      <span className="text-xs text-slate-400 font-medium">
+                        Shared by {groupStudents.length} students
+                      </span>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                      {groupStudents.map((st) => (
+                        <div key={st.id} className="p-3 rounded-lg bg-slate-900 border border-slate-800 text-xs">
+                          <div className="flex justify-between items-center mb-1 gap-2">
+                            <span className="font-bold text-white">{st.name_en}</span>
+                            <span className="px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 text-[10px] font-bold flex-shrink-0">
+                              {st.year}
+                            </span>
+                          </div>
+                          <p className="text-slate-400 mt-1">
+                            Birth Date: <code className="text-slate-300 font-mono">{st.birth_date || '—'}</code>
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                ))
+              )}
             </div>
           </div>
         )}
@@ -1194,100 +1243,143 @@ export default function AdminDashboardPage() {
                 </div>
               </div>
 
-              {/* Subject Marks Editors */}
-              <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">Subject Marks</h4>
-              {editingStudent.subjects.map((sub, idx) => (
-                <div key={idx} className="p-3 bg-slate-950 border border-slate-800 rounded-xl grid grid-cols-4 gap-2 items-center text-xs">
-                  <div>
-                    <span className="font-semibold text-white block">{sub.subject}</span>
-                    <span className="text-[10px] text-slate-500">Max: {sub.max_marks}</span>
-                  </div>
-                  <div>
-                    <label className="text-[10px] text-slate-400 block">Mark</label>
-                    <input
-                      type="text"
-                      value={sub.mark ?? ''}
-                      onChange={(e) => handleSubjectMarkChange(idx, e.target.value)}
-                      placeholder="e.g. 34 or Absent"
-                      className="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white font-mono"
-                    />
-                  </div>
-                  <div>
-                    <label className="text-[10px] text-slate-400 block">Percentage</label>
-                    <input
-                      type="text"
-                      value={sub.percentage ?? ''}
-                      onChange={(e) => {
-                        const val = e.target.value;
-                        const updatedSubs = [...editingStudent.subjects];
-                        updatedSubs[idx].percentage = val;
-                        setEditingStudent({ ...editingStudent, subjects: updatedSubs });
-                      }}
-                      className="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white"
-                    />
-                  </div>
-                  <div>
-                    <label className="text-[10px] text-slate-400 block">Grade</label>
-                    <input
-                      type="text"
-                      value={sub.grade ?? ''}
-                      onChange={(e) => {
-                        const val = e.target.value;
-                        const updatedSubs = [...editingStudent.subjects];
-                        updatedSubs[idx].grade = val;
-                        setEditingStudent({ ...editingStudent, subjects: updatedSubs });
-                      }}
-                      className="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white"
-                    />
-                  </div>
-                </div>
-              ))}
-
-              <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 pt-2">Overall Result</h4>
-              <div className="p-3 bg-slate-950 border border-slate-800 rounded-xl grid grid-cols-3 gap-3 text-xs">
-                <div>
-                  <label className="text-[10px] text-slate-400 block">Total Marks (max {editingStudent.overall.max_total})</label>
-                  <input
-                    type="text"
-                    value={editingStudent.overall.total_marks ?? ''}
-                    onChange={(e) => {
-                      setEditingStudent({
-                        ...editingStudent,
-                        overall: { ...editingStudent.overall, total_marks: e.target.value },
-                      });
-                    }}
-                    className="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded text-white font-mono"
-                  />
-                </div>
-                <div>
-                  <label className="text-[10px] text-slate-400 block">Overall Percentage</label>
-                  <input
-                    type="text"
-                    value={editingStudent.overall.percentage ?? ''}
-                    onChange={(e) => {
-                      setEditingStudent({
-                        ...editingStudent,
-                        overall: { ...editingStudent.overall, percentage: e.target.value },
-                      });
-                    }}
-                    className="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded text-white"
-                  />
-                </div>
-                <div>
-                  <label className="text-[10px] text-slate-400 block">Overall Grade</label>
-                  <input
-                    type="text"
-                    value={editingStudent.overall.grade ?? ''}
-                    onChange={(e) => {
-                      setEditingStudent({
-                        ...editingStudent,
-                        overall: { ...editingStudent.overall, grade: e.target.value },
-                      });
-                    }}
-                    className="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded text-white"
-                  />
+              {/* Term Selector inside Edit Modal */}
+              <div className="flex items-center justify-between gap-2 pt-1">
+                <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">
+                  Subject Marks — {editingTerm}
+                </h4>
+                <div className="flex gap-1.5">
+                  {displaySettings.availableTerms.map((term) => (
+                    <button
+                      key={term}
+                      type="button"
+                      onClick={() => setEditingTerm(term)}
+                      className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold transition border ${
+                        editingTerm === term
+                          ? 'bg-blue-600 text-white border-blue-500'
+                          : 'bg-slate-950 text-slate-400 border-slate-800 hover:text-white'
+                      }`}
+                    >
+                      {term}
+                    </button>
+                  ))}
                 </div>
               </div>
+              {(() => {
+                const termData = getStudentTermData(editingStudent, editingTerm);
+                return (
+                  <>
+                    {termData.subjects.map((sub, idx) => (
+                      <div key={idx} className="p-3 bg-slate-950 border border-slate-800 rounded-xl grid grid-cols-4 gap-2 items-center text-xs">
+                        <div>
+                          <span className="font-semibold text-white block">{sub.subject}</span>
+                          <span className="text-[10px] text-slate-500">Max: {sub.max_marks}</span>
+                        </div>
+                        <div>
+                          <label className="text-[10px] text-slate-400 block">Mark</label>
+                          <input
+                            type="text"
+                            value={sub.mark ?? ''}
+                            onChange={(e) => handleSubjectMarkChange(idx, e.target.value)}
+                            placeholder="e.g. 34 or Absent"
+                            className="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white font-mono"
+                          />
+                        </div>
+                        <div>
+                          <label className="text-[10px] text-slate-400 block">Percentage</label>
+                          <input
+                            type="text"
+                            value={sub.percentage ?? ''}
+                            onChange={(e) => {
+                              const val = e.target.value;
+                              const updatedSubs = termData.subjects.map((item, i) =>
+                                i === idx ? { ...item, percentage: val } : item
+                              );
+                              setEditingStudent(
+                                applyTermUpdates(editingStudent, editingTerm, updatedSubs, termData.overall)
+                              );
+                            }}
+                            className="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white"
+                          />
+                        </div>
+                        <div>
+                          <label className="text-[10px] text-slate-400 block">Grade</label>
+                          <input
+                            type="text"
+                            value={sub.grade ?? ''}
+                            onChange={(e) => {
+                              const val = e.target.value;
+                              const updatedSubs = termData.subjects.map((item, i) =>
+                                i === idx ? { ...item, grade: val } : item
+                              );
+                              setEditingStudent(
+                                applyTermUpdates(editingStudent, editingTerm, updatedSubs, termData.overall)
+                              );
+                            }}
+                            className="w-full px-2 py-1 bg-slate-900 border border-slate-700 rounded text-white"
+                          />
+                        </div>
+                      </div>
+                    ))}
+
+                    <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 pt-2">
+                      Overall Result — {editingTerm}
+                    </h4>
+                    <div className="p-3 bg-slate-950 border border-slate-800 rounded-xl grid grid-cols-3 gap-3 text-xs">
+                      <div>
+                        <label className="text-[10px] text-slate-400 block">
+                          Total Marks (max {termData.overall.max_total})
+                        </label>
+                        <input
+                          type="text"
+                          value={termData.overall.total_marks ?? ''}
+                          onChange={(e) => {
+                            setEditingStudent(
+                              applyTermUpdates(editingStudent, editingTerm, termData.subjects, {
+                                ...termData.overall,
+                                total_marks: e.target.value,
+                              })
+                            );
+                          }}
+                          className="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded text-white font-mono"
+                        />
+                      </div>
+                      <div>
+                        <label className="text-[10px] text-slate-400 block">Overall Percentage</label>
+                        <input
+                          type="text"
+                          value={termData.overall.percentage ?? ''}
+                          onChange={(e) => {
+                            setEditingStudent(
+                              applyTermUpdates(editingStudent, editingTerm, termData.subjects, {
+                                ...termData.overall,
+                                percentage: e.target.value,
+                              })
+                            );
+                          }}
+                          className="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded text-white"
+                        />
+                      </div>
+                      <div>
+                        <label className="text-[10px] text-slate-400 block">Overall Grade</label>
+                        <input
+                          type="text"
+                          value={termData.overall.grade ?? ''}
+                          onChange={(e) => {
+                            setEditingStudent(
+                              applyTermUpdates(editingStudent, editingTerm, termData.subjects, {
+                                ...termData.overall,
+                                grade: e.target.value,
+                              })
+                            );
+                          }}
+                          className="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-700 rounded text-white"
+                        />
+                      </div>
+                    </div>
+                  </>
+                );
+              })()}
             </div>
 
             <div className="flex justify-end gap-2 pt-6 border-t border-slate-800 mt-6">

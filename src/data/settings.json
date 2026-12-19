@@ -4,7 +4,7 @@
   "showPercentage": true,
   "showGrade": true,
   "showOverall": true,
-  "activeTerm": "Mid-term Examination",
+  "activeTerm": "Final Examination",
   "availableTerms": [
     "Mid-term Examination",
     "Final Examination"

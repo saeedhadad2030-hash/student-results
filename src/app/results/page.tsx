@@ -218,7 +218,7 @@ export default function ResultsPage() {
                   IPS New Mansoura
                 </h1>
                 <p className="text-xs sm:text-sm text-blue-700 font-semibold tracking-wide uppercase">
-                  International Public School • {displaySettings.activeTerm || 'Examination Results'}
+                  International Public School • {selectedTerm || 'Examination Results'}
                 </p>
               </div>
             </div>
@@ -243,7 +243,7 @@ export default function ResultsPage() {
               <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Examination Period</span>
               <p className="text-sm font-semibold text-slate-800 mt-0.5 flex items-center gap-1.5">
                 <Calendar className="w-4 h-4 text-blue-600" />
-                <span>{displaySettings.activeTerm || 'Official Assessment'}</span>
+                <span>{selectedTerm || 'Official Assessment'}</span>
               </p>
             </div>
           </div>
@@ -257,11 +257,10 @@ export default function ResultsPage() {
                   <button
                     key={t}
                     onClick={() => setSelectedTerm(t)}
-                    className={`px-3 py-1 rounded-lg text-xs font-semibold transition ${
-                      selectedTerm === t
-                        ? 'bg-blue-600 text-white shadow-sm'
-                        : 'bg-slate-100 hover:bg-slate-200 text-slate-700'
-                    }`}
+                    className={`px-3 py-1 rounded-lg text-xs font-semibold transition ${selectedTerm === t
+                      ? 'bg-blue-600 text-white shadow-sm'
+                      : 'bg-slate-100 hover:bg-slate-200 text-slate-700'
+                      }`}
                   >
                     {t}
                   </button>
@@ -382,21 +381,20 @@ export default function ResultsPage() {
                       <span className="text-xs font-semibold text-blue-300">Scale A* - F</span>
                     </div>
                     <div
-                      className={`w-14 h-14 rounded-2xl flex items-center justify-center text-2xl font-black border shadow-lg ${
-                        activeOverall.grade === 'A*'
-                          ? 'bg-emerald-500/20 text-emerald-400 border-emerald-400/30'
-                          : activeOverall.grade === 'A'
+                      className={`w-14 h-14 rounded-2xl flex items-center justify-center text-2xl font-black border shadow-lg ${activeOverall.grade === 'A*'
+                        ? 'bg-emerald-500/20 text-emerald-400 border-emerald-400/30'
+                        : activeOverall.grade === 'A'
                           ? 'bg-blue-500/20 text-blue-400 border-blue-400/30'
                           : activeOverall.grade === 'B'
-                          ? 'bg-cyan-500/20 text-cyan-400 border-cyan-400/30'
-                          : activeOverall.grade === 'C'
-                          ? 'bg-amber-500/20 text-amber-400 border-amber-400/30'
-                          : activeOverall.grade === 'D'
-                          ? 'bg-orange-500/20 text-orange-400 border-orange-400/30'
-                          : activeOverall.grade === 'E'
-                          ? 'bg-rose-500/20 text-rose-400 border-rose-400/30'
-                          : 'bg-slate-800 text-slate-300 border-slate-700'
-                      }`}
+                            ? 'bg-cyan-500/20 text-cyan-400 border-cyan-400/30'
+                            : activeOverall.grade === 'C'
+                              ? 'bg-amber-500/20 text-amber-400 border-amber-400/30'
+                              : activeOverall.grade === 'D'
+                                ? 'bg-orange-500/20 text-orange-400 border-orange-400/30'
+                                : activeOverall.grade === 'E'
+                                  ? 'bg-rose-500/20 text-rose-400 border-rose-400/30'
+                                  : 'bg-slate-800 text-slate-300 border-slate-700'
+                        }`}
                     >
                       {activeOverall.is_absent ? 'ABS' : activeOverall.grade || 'N/A'}
                     </div>
@@ -413,11 +411,15 @@ export default function ResultsPage() {
                       <span className="text-3xl font-black text-white">
                         {activeOverall.is_absent ? 'Absent' : activeOverall.total_marks ?? 'N/A'}
                       </span>
-                      {!activeOverall.is_absent && (
-                        <span className="text-sm font-semibold text-slate-400">
-                          / {activeOverall.max_total}
-                        </span>
-                      )}
+                      {!activeOverall.is_absent &&
+                        activeOverall.total_marks !== null &&
+                        activeOverall.total_marks !== undefined &&
+                        activeOverall.total_marks !== 'Not Available' &&
+                        !isNaN(Number(activeOverall.total_marks)) && (
+                          <span className="text-sm font-semibold text-slate-400">
+                            / {activeOverall.max_total}
+                          </span>
+                        )}
                     </div>
                   </div>
                 )}
@@ -451,6 +453,8 @@ export default function ResultsPage() {
                           ? 'Pass'
                           : activeOverall.is_absent
                           ? 'Examination Absent'
+                          : activeOverall.total_marks === 'Not Available'
+                          ? 'Incomplete (Absent in Subject)'
                           : 'Needs Improvement'}
                       </span>
                     </div>
