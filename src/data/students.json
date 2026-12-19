@@ -129,13 +129,21 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "113",
-          "max_total": 120,
-          "percentage": "94%",
-          "grade": "A",
+          "total_marks": "128",
+          "max_total": 135,
+          "percentage": "95%",
+          "grade": "A*",
           "is_absent": false,
           "is_error": false
         }
@@ -272,12 +280,20 @@
             "percentage": "90%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "12",
+            "percentage": "80%",
+            "grade": "B",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "98",
-          "max_total": 120,
-          "percentage": "82%",
+          "total_marks": "110",
+          "max_total": 135,
+          "percentage": "81%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -415,12 +431,20 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "11",
+            "percentage": "73%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "96",
-          "max_total": 120,
-          "percentage": "80%",
+          "total_marks": "107",
+          "max_total": 135,
+          "percentage": "79%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -560,12 +584,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "104",
-          "max_total": 120,
-          "percentage": "87%",
+          "total_marks": "119",
+          "max_total": 135,
+          "percentage": "88%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -703,12 +735,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "66",
-          "max_total": 120,
-          "percentage": "55%",
+          "total_marks": "79",
+          "max_total": 135,
+          "percentage": "59%",
           "grade": "D",
           "is_absent": false,
           "is_error": false
@@ -846,11 +886,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "11",
+            "percentage": "73%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "95",
-          "max_total": 120,
+          "total_marks": "106",
+          "max_total": 135,
           "percentage": "79%",
           "grade": "B",
           "is_absent": false,
@@ -989,12 +1037,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "104",
-          "max_total": 120,
-          "percentage": "87%",
+          "total_marks": "119",
+          "max_total": 135,
+          "percentage": "88%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -1132,11 +1188,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "116",
-          "max_total": 120,
+          "total_marks": "131",
+          "max_total": 135,
           "percentage": "97%",
           "grade": "A*",
           "is_absent": false,
@@ -1275,11 +1339,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "115",
-          "max_total": 120,
+          "total_marks": "130",
+          "max_total": 135,
           "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
@@ -1418,11 +1490,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "119",
-          "max_total": 120,
+          "total_marks": "134",
+          "max_total": 135,
           "percentage": "99%",
           "grade": "A*",
           "is_absent": false,
@@ -1561,12 +1641,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "114",
-          "max_total": 120,
-          "percentage": "95%",
+          "total_marks": "129",
+          "max_total": 135,
+          "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
           "is_error": false
@@ -1704,11 +1792,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "115",
-          "max_total": 120,
+          "total_marks": "130",
+          "max_total": 135,
           "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
@@ -1847,11 +1943,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "116",
-          "max_total": 120,
+          "total_marks": "131",
+          "max_total": 135,
           "percentage": "97%",
           "grade": "A*",
           "is_absent": false,
@@ -1990,12 +2094,20 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "10",
+            "percentage": "67%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "118",
-          "max_total": 120,
-          "percentage": "98%",
+          "total_marks": "128",
+          "max_total": 135,
+          "percentage": "95%",
           "grade": "A*",
           "is_absent": false,
           "is_error": false
@@ -2133,13 +2245,21 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "9",
+            "percentage": "60%",
+            "grade": "D",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "116",
-          "max_total": 120,
-          "percentage": "97%",
-          "grade": "A*",
+          "total_marks": "125",
+          "max_total": 135,
+          "percentage": "93%",
+          "grade": "A",
           "is_absent": false,
           "is_error": false
         }
@@ -2276,13 +2396,21 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "11",
+            "percentage": "73%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "114",
-          "max_total": 120,
-          "percentage": "95%",
-          "grade": "A*",
+          "total_marks": "125",
+          "max_total": 135,
+          "percentage": "93%",
+          "grade": "A",
           "is_absent": false,
           "is_error": false
         }
@@ -2419,12 +2547,20 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "10",
+            "percentage": "67%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "96",
-          "max_total": 120,
-          "percentage": "80%",
+          "total_marks": "106",
+          "max_total": 135,
+          "percentage": "79%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -2562,11 +2698,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "117",
-          "max_total": 120,
+          "total_marks": "132",
+          "max_total": 135,
           "percentage": "98%",
           "grade": "A*",
           "is_absent": false,
@@ -2705,11 +2849,19 @@
             "percentage": "90%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "12",
+            "percentage": "80%",
+            "grade": "B",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "93",
-          "max_total": 120,
+          "total_marks": "105",
+          "max_total": 135,
           "percentage": "78%",
           "grade": "B",
           "is_absent": false,
@@ -2848,12 +3000,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "113",
-          "max_total": 120,
-          "percentage": "94%",
+          "total_marks": "126",
+          "max_total": 135,
+          "percentage": "93%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -2991,12 +3151,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "12",
+            "percentage": "80%",
+            "grade": "B",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "118",
-          "max_total": 120,
-          "percentage": "98%",
+          "total_marks": "130",
+          "max_total": 135,
+          "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
           "is_error": false
@@ -3134,11 +3302,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "115",
-          "max_total": 120,
+          "total_marks": "129",
+          "max_total": 135,
           "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
@@ -3277,11 +3453,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "113",
-          "max_total": 120,
+          "total_marks": "127",
+          "max_total": 135,
           "percentage": "94%",
           "grade": "A",
           "is_absent": false,
@@ -3420,11 +3604,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "115",
-          "max_total": 120,
+          "total_marks": "130",
+          "max_total": 135,
           "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
@@ -3563,11 +3755,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "119",
-          "max_total": 120,
+          "total_marks": "134",
+          "max_total": 135,
           "percentage": "99%",
           "grade": "A*",
           "is_absent": false,
@@ -3706,11 +3906,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "117",
-          "max_total": 120,
+          "total_marks": "132",
+          "max_total": 135,
           "percentage": "98%",
           "grade": "A*",
           "is_absent": false,
@@ -3849,13 +4057,21 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
-          "total_marks": "102",
-          "max_total": 120,
-          "percentage": "85%",
-          "grade": "A",
+          "total_marks": "Not Available",
+          "max_total": 135,
+          "percentage": null,
+          "grade": null,
           "is_absent": false,
           "is_error": false
         }
@@ -3992,12 +4208,20 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "105",
-          "max_total": 120,
-          "percentage": "88%",
+          "total_marks": "120",
+          "max_total": 135,
+          "percentage": "89%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -4135,13 +4359,21 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "11",
+            "percentage": "73%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "102",
-          "max_total": 120,
-          "percentage": "85%",
-          "grade": "A",
+          "total_marks": "113",
+          "max_total": 135,
+          "percentage": "84%",
+          "grade": "B",
           "is_absent": false,
           "is_error": false
         }
@@ -4278,11 +4510,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "116",
-          "max_total": 120,
+          "total_marks": "131",
+          "max_total": 135,
           "percentage": "97%",
           "grade": "A*",
           "is_absent": false,
@@ -4421,11 +4661,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "116",
-          "max_total": 120,
+          "total_marks": "131",
+          "max_total": 135,
           "percentage": "97%",
           "grade": "A*",
           "is_absent": false,
@@ -4564,12 +4812,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "95",
-          "max_total": 120,
-          "percentage": "79%",
+          "total_marks": "110",
+          "max_total": 135,
+          "percentage": "81%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -4707,12 +4963,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "110",
-          "max_total": 120,
-          "percentage": "92%",
+          "total_marks": "125",
+          "max_total": 135,
+          "percentage": "93%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -4850,11 +5114,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "97",
-          "max_total": 120,
+          "total_marks": "110",
+          "max_total": 135,
           "percentage": "81%",
           "grade": "B",
           "is_absent": false,
@@ -4993,12 +5265,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "103",
-          "max_total": 120,
-          "percentage": "86%",
+          "total_marks": "118",
+          "max_total": 135,
+          "percentage": "87%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -5136,12 +5416,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "108",
-          "max_total": 120,
-          "percentage": "90%",
+          "total_marks": "123",
+          "max_total": 135,
+          "percentage": "91%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -5279,12 +5567,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "114",
-          "max_total": 120,
-          "percentage": "95%",
+          "total_marks": "129",
+          "max_total": 135,
+          "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
           "is_error": false
@@ -5422,12 +5718,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "95",
-          "max_total": 120,
-          "percentage": "79%",
+          "total_marks": "109",
+          "max_total": 135,
+          "percentage": "81%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -5565,11 +5869,19 @@
             "percentage": null,
             "grade": null,
             "is_absent": true
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
           "total_marks": "Absent",
-          "max_total": 120,
+          "max_total": 135,
           "percentage": null,
           "grade": null,
           "is_absent": true,
@@ -5708,12 +6020,20 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "110",
-          "max_total": 120,
-          "percentage": "92%",
+          "total_marks": "125",
+          "max_total": 135,
+          "percentage": "93%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -5851,12 +6171,20 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "102",
-          "max_total": 120,
-          "percentage": "85%",
+          "total_marks": "117",
+          "max_total": 135,
+          "percentage": "87%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -5994,11 +6322,19 @@
             "percentage": null,
             "grade": null,
             "is_absent": true
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
           "total_marks": "Absent",
-          "max_total": 120,
+          "max_total": 135,
           "percentage": null,
           "grade": null,
           "is_absent": true,
@@ -6137,11 +6473,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "117",
-          "max_total": 120,
+          "total_marks": "132",
+          "max_total": 135,
           "percentage": "98%",
           "grade": "A*",
           "is_absent": false,
@@ -6280,11 +6624,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "115",
-          "max_total": 120,
+          "total_marks": "129",
+          "max_total": 135,
           "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
@@ -6423,13 +6775,21 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "113",
-          "max_total": 120,
-          "percentage": "94%",
-          "grade": "A",
+          "total_marks": "128",
+          "max_total": 135,
+          "percentage": "95%",
+          "grade": "A*",
           "is_absent": false,
           "is_error": false
         }
@@ -6568,12 +6928,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "107",
-          "max_total": 120,
-          "percentage": "89%",
+          "total_marks": "122",
+          "max_total": 135,
+          "percentage": "90%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -6713,12 +7081,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "112",
-          "max_total": 120,
-          "percentage": "93%",
+          "total_marks": "127",
+          "max_total": 135,
+          "percentage": "94%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -6856,12 +7232,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "11",
+            "percentage": "73%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "92",
-          "max_total": 120,
-          "percentage": "77%",
+          "total_marks": "103",
+          "max_total": 135,
+          "percentage": "76%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -6999,12 +7383,20 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "11",
+            "percentage": "73%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "113",
-          "max_total": 130,
-          "percentage": "87%",
+          "total_marks": "124",
+          "max_total": 145,
+          "percentage": "86%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -7142,11 +7534,19 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "127",
-          "max_total": 130,
+          "total_marks": "142",
+          "max_total": 145,
           "percentage": "98%",
           "grade": "A*",
           "is_absent": false,
@@ -7287,11 +7687,19 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "122",
-          "max_total": 130,
+          "total_marks": "137",
+          "max_total": 145,
           "percentage": "94%",
           "grade": "A",
           "is_absent": false,
@@ -7430,12 +7838,20 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "7",
+            "percentage": "47%",
+            "grade": "E",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "121",
-          "max_total": 130,
-          "percentage": "93%",
+          "total_marks": "128",
+          "max_total": 145,
+          "percentage": "88%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -7573,11 +7989,19 @@
             "percentage": "88%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "117",
-          "max_total": 130,
+          "total_marks": "131",
+          "max_total": 145,
           "percentage": "90%",
           "grade": "A",
           "is_absent": false,
@@ -7716,11 +8140,19 @@
             "percentage": "78%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "114",
-          "max_total": 130,
+          "total_marks": "127",
+          "max_total": 145,
           "percentage": "88%",
           "grade": "A",
           "is_absent": false,
@@ -7859,12 +8291,20 @@
             "percentage": "88%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "8",
+            "percentage": "53%",
+            "grade": "E",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "120",
-          "max_total": 130,
-          "percentage": "92%",
+          "total_marks": "128",
+          "max_total": 145,
+          "percentage": "88%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -8002,11 +8442,19 @@
             "percentage": "85%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "115",
-          "max_total": 130,
+          "total_marks": "128",
+          "max_total": 145,
           "percentage": "88%",
           "grade": "A",
           "is_absent": false,
@@ -8145,13 +8593,21 @@
             "percentage": "90%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
-          "total_marks": "99",
-          "max_total": 130,
-          "percentage": "76%",
-          "grade": "B",
+          "total_marks": "Not Available",
+          "max_total": 145,
+          "percentage": null,
+          "grade": null,
           "is_absent": false,
           "is_error": false
         }
@@ -8288,11 +8744,19 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
           "total_marks": "Not Available",
-          "max_total": 130,
+          "max_total": 145,
           "percentage": null,
           "grade": null,
           "is_absent": false,
@@ -8431,12 +8895,20 @@
             "percentage": "90%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "103",
-          "max_total": 130,
-          "percentage": "79%",
+          "total_marks": "118",
+          "max_total": 145,
+          "percentage": "81%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -8576,13 +9048,21 @@
             "percentage": "57%",
             "grade": "D",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
-          "total_marks": "76",
-          "max_total": 130,
-          "percentage": "58%",
-          "grade": "D",
+          "total_marks": "Not Available",
+          "max_total": 145,
+          "percentage": null,
+          "grade": null,
           "is_absent": false,
           "is_error": false
         }
@@ -8719,11 +9199,19 @@
             "percentage": "80%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "116",
-          "max_total": 130,
+          "total_marks": "129",
+          "max_total": 145,
           "percentage": "89%",
           "grade": "A",
           "is_absent": false,
@@ -8862,12 +9350,20 @@
             "percentage": "88%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "103",
-          "max_total": 130,
-          "percentage": "79%",
+          "total_marks": "116",
+          "max_total": 145,
+          "percentage": "80%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -9005,12 +9501,20 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "113",
-          "max_total": 130,
-          "percentage": "87%",
+          "total_marks": "128",
+          "max_total": 145,
+          "percentage": "88%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -9148,13 +9652,21 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "9",
+            "percentage": "60%",
+            "grade": "D",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "123",
-          "max_total": 130,
-          "percentage": "95%",
-          "grade": "A*",
+          "total_marks": "132",
+          "max_total": 145,
+          "percentage": "91%",
+          "grade": "A",
           "is_absent": false,
           "is_error": false
         }
@@ -9291,12 +9803,20 @@
             "percentage": "90%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "8",
+            "percentage": "53%",
+            "grade": "E",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "105",
-          "max_total": 130,
-          "percentage": "81%",
+          "total_marks": "113",
+          "max_total": 145,
+          "percentage": "78%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -9434,13 +9954,21 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
-          "total_marks": "122",
-          "max_total": 130,
-          "percentage": "94%",
-          "grade": "A",
+          "total_marks": "Not Available",
+          "max_total": 145,
+          "percentage": null,
+          "grade": null,
           "is_absent": false,
           "is_error": false
         }
@@ -9577,12 +10105,20 @@
             "percentage": "88%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "122",
-          "max_total": 130,
-          "percentage": "94%",
+          "total_marks": "135",
+          "max_total": 145,
+          "percentage": "93%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -9720,12 +10256,20 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "10",
+            "percentage": "67%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "108",
-          "max_total": 130,
-          "percentage": "83%",
+          "total_marks": "118",
+          "max_total": 145,
+          "percentage": "81%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -9863,11 +10407,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "122",
-          "max_total": 130,
+          "total_marks": "137",
+          "max_total": 145,
           "percentage": "94%",
           "grade": "A",
           "is_absent": false,
@@ -10006,13 +10558,21 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "123",
-          "max_total": 130,
-          "percentage": "95%",
-          "grade": "A*",
+          "total_marks": "136",
+          "max_total": 145,
+          "percentage": "94%",
+          "grade": "A",
           "is_absent": false,
           "is_error": false
         }
@@ -10149,12 +10709,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "124",
-          "max_total": 130,
-          "percentage": "95%",
+          "total_marks": "139",
+          "max_total": 145,
+          "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
           "is_error": false
@@ -10292,12 +10860,20 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "114",
-          "max_total": 130,
-          "percentage": "88%",
+          "total_marks": "129",
+          "max_total": 145,
+          "percentage": "89%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -10435,12 +11011,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "111",
-          "max_total": 130,
-          "percentage": "85%",
+          "total_marks": "125",
+          "max_total": 145,
+          "percentage": "86%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -10580,11 +11164,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "123",
-          "max_total": 130,
+          "total_marks": "138",
+          "max_total": 145,
           "percentage": "95%",
           "grade": "A*",
           "is_absent": false,
@@ -10723,12 +11315,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "119",
-          "max_total": 130,
-          "percentage": "92%",
+          "total_marks": "132",
+          "max_total": 145,
+          "percentage": "91%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -10866,12 +11466,20 @@
             "percentage": "78%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "100",
-          "max_total": 130,
-          "percentage": "77%",
+          "total_marks": "113",
+          "max_total": 145,
+          "percentage": "78%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -11009,12 +11617,20 @@
             "percentage": "85%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "8",
+            "percentage": "53%",
+            "grade": "E",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "90",
-          "max_total": 130,
-          "percentage": "69%",
+          "total_marks": "98",
+          "max_total": 145,
+          "percentage": "68%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -11152,12 +11768,20 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "93",
-          "max_total": 130,
-          "percentage": "72%",
+          "total_marks": "106",
+          "max_total": 145,
+          "percentage": "73%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -11295,11 +11919,19 @@
             "percentage": "83%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "11",
+            "percentage": "73%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "99",
-          "max_total": 130,
+          "total_marks": "110",
+          "max_total": 145,
           "percentage": "76%",
           "grade": "B",
           "is_absent": false,
@@ -11438,12 +12070,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "12",
+            "percentage": "80%",
+            "grade": "B",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "121",
-          "max_total": 130,
-          "percentage": "93%",
+          "total_marks": "133",
+          "max_total": 145,
+          "percentage": "92%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -11581,12 +12221,20 @@
             "percentage": "90%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "114",
-          "max_total": 130,
-          "percentage": "88%",
+          "total_marks": "129",
+          "max_total": 145,
+          "percentage": "89%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -11724,12 +12372,20 @@
             "percentage": "78%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "98",
-          "max_total": 130,
-          "percentage": "75%",
+          "total_marks": "111",
+          "max_total": 145,
+          "percentage": "77%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -11867,12 +12523,20 @@
             "percentage": "83%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "8",
+            "percentage": "53%",
+            "grade": "E",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "92",
-          "max_total": 130,
-          "percentage": "71%",
+          "total_marks": "100",
+          "max_total": 145,
+          "percentage": "69%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -12010,12 +12674,20 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "120",
-          "max_total": 130,
-          "percentage": "92%",
+          "total_marks": "135",
+          "max_total": 145,
+          "percentage": "93%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -12153,11 +12825,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "126",
-          "max_total": 130,
+          "total_marks": "141",
+          "max_total": 145,
           "percentage": "97%",
           "grade": "A*",
           "is_absent": false,
@@ -12296,12 +12976,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "124",
-          "max_total": 130,
-          "percentage": "95%",
+          "total_marks": "139",
+          "max_total": 145,
+          "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
           "is_error": false
@@ -12439,12 +13127,20 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "118",
-          "max_total": 130,
-          "percentage": "91%",
+          "total_marks": "133",
+          "max_total": 145,
+          "percentage": "92%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -12582,12 +13278,20 @@
             "percentage": "88%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "117",
-          "max_total": 130,
-          "percentage": "90%",
+          "total_marks": "132",
+          "max_total": 145,
+          "percentage": "91%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -12725,13 +13429,21 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "12",
+            "percentage": "80%",
+            "grade": "B",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "125",
-          "max_total": 130,
-          "percentage": "96%",
-          "grade": "A*",
+          "total_marks": "137",
+          "max_total": 145,
+          "percentage": "94%",
+          "grade": "A",
           "is_absent": false,
           "is_error": false
         }
@@ -12868,12 +13580,20 @@
             "percentage": "88%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "8",
+            "percentage": "53%",
+            "grade": "E",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "102",
-          "max_total": 130,
-          "percentage": "78%",
+          "total_marks": "110",
+          "max_total": 145,
+          "percentage": "76%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -13013,12 +13733,20 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "113",
-          "max_total": 130,
-          "percentage": "87%",
+          "total_marks": "127",
+          "max_total": 145,
+          "percentage": "88%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -13156,12 +13884,20 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "9",
+            "percentage": "60%",
+            "grade": "D",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "116",
-          "max_total": 130,
-          "percentage": "89%",
+          "total_marks": "125",
+          "max_total": 145,
+          "percentage": "86%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -13299,11 +14035,19 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "220",
-          "max_total": 240,
+          "total_marks": "235",
+          "max_total": 255,
           "percentage": "92%",
           "grade": "A",
           "is_absent": false,
@@ -13442,12 +14186,20 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "216",
-          "max_total": 240,
-          "percentage": "90%",
+          "total_marks": "231",
+          "max_total": 255,
+          "percentage": "91%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -13585,12 +14337,20 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "217",
-          "max_total": 240,
-          "percentage": "90%",
+          "total_marks": "232",
+          "max_total": 255,
+          "percentage": "91%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -13730,12 +14490,20 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "229",
-          "max_total": 240,
-          "percentage": "95%",
+          "total_marks": "244",
+          "max_total": 255,
+          "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
           "is_error": false
@@ -13873,12 +14641,20 @@
             "percentage": "85%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "197",
-          "max_total": 240,
-          "percentage": "82%",
+          "total_marks": "212",
+          "max_total": 255,
+          "percentage": "83%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -14016,11 +14792,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "232",
-          "max_total": 240,
+          "total_marks": "247",
+          "max_total": 255,
           "percentage": "97%",
           "grade": "A*",
           "is_absent": false,
@@ -14159,12 +14943,20 @@
             "percentage": "78%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "204",
-          "max_total": 240,
-          "percentage": "85%",
+          "total_marks": "219",
+          "max_total": 255,
+          "percentage": "86%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -14302,13 +15094,21 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "226",
-          "max_total": 240,
-          "percentage": "94%",
-          "grade": "A",
+          "total_marks": "241",
+          "max_total": 255,
+          "percentage": "95%",
+          "grade": "A*",
           "is_absent": false,
           "is_error": false
         }
@@ -14445,11 +15245,19 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "215",
-          "max_total": 240,
+          "total_marks": "230",
+          "max_total": 255,
           "percentage": "90%",
           "grade": "A",
           "is_absent": false,
@@ -14588,12 +15396,20 @@
             "percentage": "83%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "172",
-          "max_total": 240,
-          "percentage": "72%",
+          "total_marks": "187",
+          "max_total": 255,
+          "percentage": "73%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -14731,12 +15547,20 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "212",
-          "max_total": 240,
-          "percentage": "88%",
+          "total_marks": "227",
+          "max_total": 255,
+          "percentage": "89%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -14874,11 +15698,19 @@
             "percentage": null,
             "grade": null,
             "is_absent": true
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
           "total_marks": "Absent",
-          "max_total": 240,
+          "max_total": 255,
           "percentage": null,
           "grade": null,
           "is_absent": true,
@@ -15017,12 +15849,20 @@
             "percentage": "82%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "7",
+            "percentage": "47%",
+            "grade": "E",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "162",
-          "max_total": 240,
-          "percentage": "68%",
+          "total_marks": "169",
+          "max_total": 255,
+          "percentage": "66%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -15160,11 +16000,19 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "231",
-          "max_total": 240,
+          "total_marks": "245",
+          "max_total": 255,
           "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
@@ -15303,11 +16151,19 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "231",
-          "max_total": 240,
+          "total_marks": "246",
+          "max_total": 255,
           "percentage": "96%",
           "grade": "A*",
           "is_absent": false,
@@ -15446,11 +16302,19 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "212",
-          "max_total": 240,
+          "total_marks": "225",
+          "max_total": 255,
           "percentage": "88%",
           "grade": "A",
           "is_absent": false,
@@ -15589,11 +16453,19 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "223",
-          "max_total": 240,
+          "total_marks": "238",
+          "max_total": 255,
           "percentage": "93%",
           "grade": "A",
           "is_absent": false,
@@ -15732,12 +16604,20 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "11",
+            "percentage": "73%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "201",
-          "max_total": 240,
-          "percentage": "84%",
+          "total_marks": "212",
+          "max_total": 255,
+          "percentage": "83%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -15875,12 +16755,20 @@
             "percentage": "88%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "193",
-          "max_total": 240,
-          "percentage": "80%",
+          "total_marks": "208",
+          "max_total": 255,
+          "percentage": "82%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -16018,12 +16906,20 @@
             "percentage": "90%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "183",
-          "max_total": 240,
-          "percentage": "76%",
+          "total_marks": "198",
+          "max_total": 255,
+          "percentage": "78%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -16161,12 +17057,20 @@
             "percentage": "87%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "11",
+            "percentage": "73%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "196",
-          "max_total": 240,
-          "percentage": "82%",
+          "total_marks": "207",
+          "max_total": 255,
+          "percentage": "81%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -16304,11 +17208,19 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "213",
-          "max_total": 240,
+          "total_marks": "228",
+          "max_total": 255,
           "percentage": "89%",
           "grade": "A",
           "is_absent": false,
@@ -16447,12 +17359,20 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "193",
-          "max_total": 240,
-          "percentage": "80%",
+          "total_marks": "208",
+          "max_total": 255,
+          "percentage": "82%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -16590,13 +17510,21 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "226",
-          "max_total": 240,
-          "percentage": "94%",
-          "grade": "A",
+          "total_marks": "241",
+          "max_total": 255,
+          "percentage": "95%",
+          "grade": "A*",
           "is_absent": false,
           "is_error": false
         }
@@ -16733,12 +17661,20 @@
             "percentage": "92%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "190",
-          "max_total": 240,
-          "percentage": "79%",
+          "total_marks": "205",
+          "max_total": 255,
+          "percentage": "80%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -16876,12 +17812,20 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "224",
-          "max_total": 240,
-          "percentage": "93%",
+          "total_marks": "239",
+          "max_total": 255,
+          "percentage": "94%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -17019,11 +17963,19 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "233",
-          "max_total": 240,
+          "total_marks": "248",
+          "max_total": 255,
           "percentage": "97%",
           "grade": "A*",
           "is_absent": false,
@@ -17162,12 +18114,20 @@
             "percentage": "78%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "141",
-          "max_total": 240,
-          "percentage": "59%",
+          "total_marks": "156",
+          "max_total": 255,
+          "percentage": "61%",
           "grade": "D",
           "is_absent": false,
           "is_error": false
@@ -17305,12 +18265,20 @@
             "percentage": "78%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "188",
-          "max_total": 240,
-          "percentage": "78%",
+          "total_marks": "201",
+          "max_total": 255,
+          "percentage": "79%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -17448,13 +18416,21 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "201",
-          "max_total": 240,
-          "percentage": "84%",
-          "grade": "B",
+          "total_marks": "216",
+          "max_total": 255,
+          "percentage": "85%",
+          "grade": "A",
           "is_absent": false,
           "is_error": false
         }
@@ -17591,12 +18567,20 @@
             "percentage": "87%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "214",
-          "max_total": 240,
-          "percentage": "89%",
+          "total_marks": "229",
+          "max_total": 255,
+          "percentage": "90%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -17734,13 +18718,21 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
-          "total_marks": "210",
-          "max_total": 240,
-          "percentage": "88%",
-          "grade": "A",
+          "total_marks": "Not Available",
+          "max_total": 255,
+          "percentage": null,
+          "grade": null,
           "is_absent": false,
           "is_error": false
         }
@@ -17877,11 +18869,19 @@
             "percentage": "92%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "225",
-          "max_total": 240,
+          "total_marks": "240",
+          "max_total": 255,
           "percentage": "94%",
           "grade": "A",
           "is_absent": false,
@@ -18020,11 +19020,19 @@
             "percentage": "92%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "223",
-          "max_total": 240,
+          "total_marks": "238",
+          "max_total": 255,
           "percentage": "93%",
           "grade": "A",
           "is_absent": false,
@@ -18163,11 +19171,19 @@
             "percentage": null,
             "grade": null,
             "is_absent": true
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
           "total_marks": "Absent",
-          "max_total": 240,
+          "max_total": 255,
           "percentage": null,
           "grade": null,
           "is_absent": true,
@@ -18306,12 +19322,20 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "219",
-          "max_total": 240,
-          "percentage": "91%",
+          "total_marks": "234",
+          "max_total": 255,
+          "percentage": "92%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -18449,11 +19473,19 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "235",
-          "max_total": 240,
+          "total_marks": "250",
+          "max_total": 255,
           "percentage": "98%",
           "grade": "A*",
           "is_absent": false,
@@ -18592,11 +19624,19 @@
             "percentage": "90%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "208",
-          "max_total": 240,
+          "total_marks": "223",
+          "max_total": 255,
           "percentage": "87%",
           "grade": "A",
           "is_absent": false,
@@ -18735,12 +19775,20 @@
             "percentage": "87%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "181",
-          "max_total": 240,
-          "percentage": "75%",
+          "total_marks": "195",
+          "max_total": 255,
+          "percentage": "76%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -18878,13 +19926,21 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
-          "total_marks": "221",
-          "max_total": 240,
-          "percentage": "92%",
-          "grade": "A",
+          "total_marks": "Not Available",
+          "max_total": 255,
+          "percentage": null,
+          "grade": null,
           "is_absent": false,
           "is_error": false
         }
@@ -19021,12 +20077,20 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "198",
-          "max_total": 240,
-          "percentage": "83%",
+          "total_marks": "213",
+          "max_total": 255,
+          "percentage": "84%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -19164,11 +20228,19 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "239",
-          "max_total": 240,
+          "total_marks": "254",
+          "max_total": 255,
           "percentage": "100%",
           "grade": "A*",
           "is_absent": false,
@@ -19307,12 +20379,20 @@
             "percentage": "83%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "166",
-          "max_total": 240,
-          "percentage": "69%",
+          "total_marks": "181",
+          "max_total": 255,
+          "percentage": "71%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -19450,11 +20530,19 @@
             "percentage": "75%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "11",
+            "percentage": "73%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "195",
-          "max_total": 240,
+          "total_marks": "206",
+          "max_total": 255,
           "percentage": "81%",
           "grade": "B",
           "is_absent": false,
@@ -19593,11 +20681,19 @@
             "percentage": "63%",
             "grade": "D",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "7",
+            "percentage": "47%",
+            "grade": "E",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "127",
-          "max_total": 240,
+          "total_marks": "134",
+          "max_total": 255,
           "percentage": "53%",
           "grade": "E",
           "is_absent": false,
@@ -19736,11 +20832,19 @@
             "percentage": "85%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "12",
+            "percentage": "80%",
+            "grade": "B",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "167",
-          "max_total": 240,
+          "total_marks": "179",
+          "max_total": 255,
           "percentage": "70%",
           "grade": "C",
           "is_absent": false,
@@ -19911,13 +21015,29 @@
             "percentage": "68%",
             "grade": "C",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
-          "total_marks": "112",
-          "max_total": 220,
-          "percentage": "51%",
-          "grade": "E",
+          "total_marks": "Not Available",
+          "max_total": 255,
+          "percentage": null,
+          "grade": null,
           "is_absent": false,
           "is_error": false
         }
@@ -20086,11 +21206,27 @@
             "percentage": null,
             "grade": null,
             "is_absent": true
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
           "total_marks": "Absent",
-          "max_total": 220,
+          "max_total": 255,
           "percentage": null,
           "grade": null,
           "is_absent": true,
@@ -20261,11 +21397,27 @@
             "percentage": null,
             "grade": null,
             "is_absent": true
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
           "total_marks": "Absent",
-          "max_total": 220,
+          "max_total": 255,
           "percentage": null,
           "grade": null,
           "is_absent": true,
@@ -20436,12 +21588,28 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "16",
+            "percentage": "80%",
+            "grade": "B",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "198",
-          "max_total": 220,
-          "percentage": "90%",
+          "total_marks": "228",
+          "max_total": 255,
+          "percentage": "89%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -20613,12 +21781,28 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "17.5",
+            "percentage": "88%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "157",
-          "max_total": 220,
-          "percentage": "71%",
+          "total_marks": "188.5",
+          "max_total": 255,
+          "percentage": "74%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -20788,12 +21972,28 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "20",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "195",
-          "max_total": 220,
-          "percentage": "89%",
+          "total_marks": "230",
+          "max_total": 255,
+          "percentage": "90%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -20963,12 +22163,28 @@
             "percentage": "85%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "10",
+            "percentage": "67%",
+            "grade": "C",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "17.5",
+            "percentage": "88%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "146",
-          "max_total": 220,
-          "percentage": "66%",
+          "total_marks": "173.5",
+          "max_total": 255,
+          "percentage": "68%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -21138,12 +22354,28 @@
             "percentage": "92%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "14",
+            "percentage": "70%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "158",
-          "max_total": 220,
-          "percentage": "72%",
+          "total_marks": "187",
+          "max_total": 255,
+          "percentage": "73%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -21313,12 +22545,28 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "20",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "149",
-          "max_total": 220,
-          "percentage": "68%",
+          "total_marks": "183",
+          "max_total": 255,
+          "percentage": "72%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -21488,12 +22736,28 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "20",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "195",
-          "max_total": 220,
-          "percentage": "89%",
+          "total_marks": "229",
+          "max_total": 255,
+          "percentage": "90%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -21663,13 +22927,29 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "20",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "184",
-          "max_total": 220,
-          "percentage": "84%",
-          "grade": "B",
+          "total_marks": "218",
+          "max_total": 255,
+          "percentage": "85%",
+          "grade": "A",
           "is_absent": false,
           "is_error": false
         }
@@ -21838,11 +23118,27 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "18",
+            "percentage": "90%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "195",
-          "max_total": 220,
+          "total_marks": "227",
+          "max_total": 255,
           "percentage": "89%",
           "grade": "A",
           "is_absent": false,
@@ -22013,12 +23309,28 @@
             "percentage": "85%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "17",
+            "percentage": "85%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "167",
-          "max_total": 220,
-          "percentage": "76%",
+          "total_marks": "199",
+          "max_total": 255,
+          "percentage": "78%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -22188,12 +23500,28 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "20",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "173",
-          "max_total": 220,
-          "percentage": "79%",
+          "total_marks": "207",
+          "max_total": 255,
+          "percentage": "81%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -22363,12 +23691,28 @@
             "percentage": "88%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "17.5",
+            "percentage": "88%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "181",
-          "max_total": 220,
-          "percentage": "82%",
+          "total_marks": "211.5",
+          "max_total": 255,
+          "percentage": "83%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -22538,12 +23882,28 @@
             "percentage": "100%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "20",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "204",
-          "max_total": 220,
-          "percentage": "93%",
+          "total_marks": "239",
+          "max_total": 255,
+          "percentage": "94%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -22713,12 +24073,28 @@
             "percentage": "78%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "9",
+            "percentage": "60%",
+            "grade": "D",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "13",
+            "percentage": "65%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "163",
-          "max_total": 220,
-          "percentage": "74%",
+          "total_marks": "185",
+          "max_total": 255,
+          "percentage": "73%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -22888,12 +24264,28 @@
             "percentage": "95%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "15",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "14",
+            "percentage": "70%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "172",
-          "max_total": 220,
-          "percentage": "78%",
+          "total_marks": "201",
+          "max_total": 255,
+          "percentage": "79%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -23063,12 +24455,28 @@
             "percentage": "85%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "12",
+            "percentage": "80%",
+            "grade": "B",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "19.5",
+            "percentage": "98%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "182",
-          "max_total": 220,
-          "percentage": "83%",
+          "total_marks": "213.5",
+          "max_total": 255,
+          "percentage": "84%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -23238,12 +24646,28 @@
             "percentage": "93%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "20",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "188",
-          "max_total": 220,
-          "percentage": "85%",
+          "total_marks": "222",
+          "max_total": 255,
+          "percentage": "87%",
           "grade": "A",
           "is_absent": false,
           "is_error": false
@@ -23415,12 +24839,28 @@
             "percentage": "87%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "9",
+            "percentage": "60%",
+            "grade": "D",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "19",
+            "percentage": "95%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "159",
-          "max_total": 220,
-          "percentage": "72%",
+          "total_marks": "187",
+          "max_total": 255,
+          "percentage": "73%",
           "grade": "C",
           "is_absent": false,
           "is_error": false
@@ -23590,13 +25030,29 @@
             "percentage": "88%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "17.5",
+            "percentage": "88%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "184",
-          "max_total": 220,
-          "percentage": "84%",
-          "grade": "B",
+          "total_marks": "215.5",
+          "max_total": 255,
+          "percentage": "85%",
+          "grade": "A",
           "is_absent": false,
           "is_error": false
         }
@@ -23765,13 +25221,29 @@
             "percentage": "82%",
             "grade": "B",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "14",
+            "percentage": "70%",
+            "grade": "C",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "140",
-          "max_total": 220,
-          "percentage": "64%",
-          "grade": "D",
+          "total_marks": "168",
+          "max_total": 255,
+          "percentage": "66%",
+          "grade": "C",
           "is_absent": false,
           "is_error": false
         }
@@ -23940,11 +25412,27 @@
             "percentage": null,
             "grade": null,
             "is_absent": true
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "Absent",
+            "percentage": null,
+            "grade": null,
+            "is_absent": true
           }
         ],
         "overall": {
           "total_marks": "Absent",
-          "max_total": 220,
+          "max_total": 255,
           "percentage": null,
           "grade": null,
           "is_absent": true,
@@ -24115,12 +25603,28 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "10",
+            "percentage": "67%",
+            "grade": "C",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "19",
+            "percentage": "95%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "166",
-          "max_total": 220,
-          "percentage": "75%",
+          "total_marks": "195",
+          "max_total": 255,
+          "percentage": "76%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -24290,12 +25794,28 @@
             "percentage": "98%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "14",
+            "percentage": "93%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "17.5",
+            "percentage": "88%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "183",
-          "max_total": 220,
-          "percentage": "83%",
+          "total_marks": "214.5",
+          "max_total": 255,
+          "percentage": "84%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
@@ -24465,13 +25985,29 @@
             "percentage": "92%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "20",
+            "percentage": "100%",
+            "grade": "A*",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "184",
-          "max_total": 220,
-          "percentage": "84%",
-          "grade": "B",
+          "total_marks": "217",
+          "max_total": 255,
+          "percentage": "85%",
+          "grade": "A",
           "is_absent": false,
           "is_error": false
         }
@@ -24640,11 +26176,27 @@
             "percentage": "97%",
             "grade": "A*",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "12",
+            "percentage": "80%",
+            "grade": "B",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "17",
+            "percentage": "85%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "175",
-          "max_total": 220,
+          "total_marks": "204",
+          "max_total": 255,
           "percentage": "80%",
           "grade": "B",
           "is_absent": false,
@@ -24815,12 +26367,28 @@
             "percentage": "87%",
             "grade": "A",
             "is_absent": false
+          },
+          {
+            "subject": "ICT",
+            "max_marks": 15,
+            "mark": "13",
+            "percentage": "87%",
+            "grade": "A",
+            "is_absent": false
+          },
+          {
+            "subject": "Second L",
+            "max_marks": 20,
+            "mark": "17.5",
+            "percentage": "88%",
+            "grade": "A",
+            "is_absent": false
           }
         ],
         "overall": {
-          "total_marks": "171",
-          "max_total": 220,
-          "percentage": "78%",
+          "total_marks": "201.5",
+          "max_total": 255,
+          "percentage": "79%",
           "grade": "B",
           "is_absent": false,
           "is_error": false
