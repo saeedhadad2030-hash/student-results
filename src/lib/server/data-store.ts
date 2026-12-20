@@ -61,32 +61,187 @@ function persistStudents(): boolean {
   }
 }
 
-export function getDisplaySettings(): DisplaySettings {
+const DEFAULT_SETTINGS: DisplaySettings = {
+  isPublished: true,
+  showMarks: true,
+  showPercentage: true,
+  showGrade: true,
+  showOverall: true,
+  activeTerm: 'Final Examination',
+  availableTerms: ['Mid-term Examination', 'Final Examination'],
+};
+
+interface SupabaseSettingsRow {
+  id: number;
+  is_published: boolean;
+  show_marks: boolean;
+  show_percentage: boolean;
+  show_grade: boolean;
+  show_overall: boolean;
+  active_term: string;
+  available_terms: string[];
+  updated_at?: string;
+}
+
+function getSupabaseConfig(): { url: string; key: string } | null {
+  const url = (process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || '').trim().replace(/\/+$/, '');
+  const key = (process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SECRET_KEY || '').trim();
+  if (!url || !key) return null;
+  return { url, key };
+}
+
+function getSupabaseHeaders(apiKey: string, extra?: Record<string, string>): Record<string, string> {
+  const headers: Record<string, string> = {
+    apikey: apiKey,
+    'Content-Type': 'application/json',
+    ...extra,
+  };
+  if (!apiKey.startsWith('sb_')) {
+    headers['Authorization'] = `Bearer ${apiKey}`;
+  }
+  return headers;
+}
+
+function rowToSettings(row: SupabaseSettingsRow): DisplaySettings {
+  return {
+    isPublished: Boolean(row.is_published),
+    showMarks: Boolean(row.show_marks),
+    showPercentage: Boolean(row.show_percentage),
+    showGrade: Boolean(row.show_grade),
+    showOverall: Boolean(row.show_overall),
+    activeTerm: typeof row.active_term === 'string' && row.active_term ? row.active_term : DEFAULT_SETTINGS.activeTerm,
+    availableTerms:
+      Array.isArray(row.available_terms) && row.available_terms.length > 0
+        ? row.available_terms
+        : DEFAULT_SETTINGS.availableTerms,
+  };
+}
+
+function settingsToRow(settings: DisplaySettings): SupabaseSettingsRow {
+  return {
+    id: 1,
+    is_published: Boolean(settings.isPublished),
+    show_marks: Boolean(settings.showMarks),
+    show_percentage: Boolean(settings.showPercentage),
+    show_grade: Boolean(settings.showGrade),
+    show_overall: Boolean(settings.showOverall),
+    active_term: settings.activeTerm || DEFAULT_SETTINGS.activeTerm,
+    available_terms:
+      Array.isArray(settings.availableTerms) && settings.availableTerms.length > 0
+        ? settings.availableTerms
+        : DEFAULT_SETTINGS.availableTerms,
+    updated_at: new Date().toISOString(),
+  };
+}
+
+function readLocalSettings(): DisplaySettings {
   if (!cachedSettings) {
     try {
       if (fs.existsSync(SETTINGS_FILE)) {
-        cachedSettings = JSON.parse(fs.readFileSync(SETTINGS_FILE, 'utf-8'));
+        cachedSettings = {
+          ...DEFAULT_SETTINGS,
+          ...JSON.parse(fs.readFileSync(SETTINGS_FILE, 'utf-8')),
+        };
       }
     } catch (e) {
       console.error('Error reading settings file:', e);
     }
     if (!cachedSettings) {
-      cachedSettings = {
-        isPublished: true,
-        showMarks: true,
-        showPercentage: true,
-        showGrade: true,
-        showOverall: true,
-        activeTerm: 'Mid-term Examination',
-        availableTerms: ['Mid-term Examination', 'Final Examination'],
-      };
+      cachedSettings = { ...DEFAULT_SETTINGS };
     }
   }
   return cachedSettings;
 }
 
+export function getDisplaySettings(): DisplaySettings {
+  return readLocalSettings();
+}
+
+export async function fetchDisplaySettings(): Promise<DisplaySettings> {
+  const sb = getSupabaseConfig();
+  if (!sb) {
+    return readLocalSettings();
+  }
+
+  try {
+    const res = await fetch(`${sb.url}/rest/v1/app_settings?id=eq.1&select=*`, {
+      method: 'GET',
+      headers: getSupabaseHeaders(sb.key),
+      cache: 'no-store',
+    });
+
+    if (!res.ok) {
+      const errText = await res.text();
+      console.error('Supabase fetchDisplaySettings failed:', res.status, errText);
+      return readLocalSettings();
+    }
+
+    const rows = (await res.json()) as SupabaseSettingsRow[];
+    if (Array.isArray(rows) && rows.length > 0) {
+      const settings = rowToSettings(rows[0]);
+      cachedSettings = settings;
+      return settings;
+    }
+
+    // No row yet — return defaults (will be created on first save)
+    return readLocalSettings();
+  } catch (err) {
+    console.error('Supabase fetchDisplaySettings error:', err);
+    return readLocalSettings();
+  }
+}
+
+export async function saveDisplaySettings(updates: Partial<DisplaySettings>): Promise<DisplaySettings> {
+  const current = await fetchDisplaySettings();
+  const next: DisplaySettings = {
+    isPublished: updates.isPublished !== undefined ? Boolean(updates.isPublished) : current.isPublished,
+    showMarks: updates.showMarks !== undefined ? Boolean(updates.showMarks) : current.showMarks,
+    showPercentage: updates.showPercentage !== undefined ? Boolean(updates.showPercentage) : current.showPercentage,
+    showGrade: updates.showGrade !== undefined ? Boolean(updates.showGrade) : current.showGrade,
+    showOverall: updates.showOverall !== undefined ? Boolean(updates.showOverall) : current.showOverall,
+    activeTerm: updates.activeTerm !== undefined ? String(updates.activeTerm) : current.activeTerm,
+    availableTerms:
+      Array.isArray(updates.availableTerms) && updates.availableTerms.length > 0
+        ? updates.availableTerms
+        : current.availableTerms,
+  };
+
+  const sb = getSupabaseConfig();
+  if (sb) {
+    const res = await fetch(`${sb.url}/rest/v1/app_settings?on_conflict=id`, {
+      method: 'POST',
+      headers: getSupabaseHeaders(sb.key, {
+        Prefer: 'resolution=merge-duplicates,return=representation',
+      }),
+      body: JSON.stringify(settingsToRow(next)),
+      cache: 'no-store',
+    });
+
+    if (!res.ok) {
+      const errText = await res.text();
+      console.error('Supabase saveDisplaySettings failed:', res.status, errText);
+      throw new Error(`Failed to save settings to Supabase (HTTP ${res.status}).`);
+    }
+
+    const rows = (await res.json()) as SupabaseSettingsRow[];
+    const saved = Array.isArray(rows) && rows.length > 0 ? rowToSettings(rows[0]) : next;
+    cachedSettings = saved;
+    return saved;
+  }
+
+  // On Vercel without Supabase env vars, disk is read-only — fail loudly instead of faking success.
+  if (process.env.VERCEL) {
+    throw new Error('Supabase is not configured. Add SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY in Vercel.');
+  }
+
+  // Local development fallback
+  fs.writeFileSync(SETTINGS_FILE, JSON.stringify(next, null, 2), 'utf-8');
+  cachedSettings = next;
+  return next;
+}
+
 export function updateDisplaySettings(updates: Partial<DisplaySettings>): DisplaySettings {
-  const current = getDisplaySettings();
+  const current = readLocalSettings();
   cachedSettings = {
     ...current,
     ...updates,

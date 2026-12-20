@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { lookupByLoginCode, isResultsPublished } from '@/lib/server/data-store';
+import { lookupByLoginCode, fetchDisplaySettings } from '@/lib/server/data-store';
 import { createStudentToken, setAuthCookie, STUDENT_COOKIE_NAME, checkRateLimit } from '@/lib/server/auth';
+
+export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
   try {
@@ -20,7 +22,8 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Please enter your login code.' }, { status: 400 });
     }
 
-    if (!isResultsPublished()) {
+    const displaySettings = await fetchDisplaySettings();
+    if (!displaySettings.isPublished) {
       return NextResponse.json(
         { error: 'Results are currently under administrative review and will be published shortly.' },
         { status: 403 }

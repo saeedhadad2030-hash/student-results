@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { verifySecondaryLogin, isResultsPublished } from '@/lib/server/data-store';
+import { verifySecondaryLogin, fetchDisplaySettings } from '@/lib/server/data-store';
 import { createStudentToken, setAuthCookie, STUDENT_COOKIE_NAME, checkRateLimit } from '@/lib/server/auth';
+
+export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
   try {
@@ -23,7 +25,8 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    if (!isResultsPublished()) {
+    const displaySettings = await fetchDisplaySettings();
+    if (!displaySettings.isPublished) {
       return NextResponse.json(
         { error: 'Results are currently under administrative review.' },
         { status: 403 }

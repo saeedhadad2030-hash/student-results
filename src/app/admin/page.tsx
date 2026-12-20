@@ -121,6 +121,7 @@ export default function AdminDashboardPage() {
   };
 
   const updateSetting = async (updated: Partial<DisplaySettings>) => {
+    const prevSettings = displaySettings;
     const nextSettings = { ...displaySettings, ...updated };
     setDisplaySettings(nextSettings);
     setSavingSettings(true);
@@ -130,12 +131,23 @@ export default function AdminDashboardPage() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(nextSettings),
       });
-      if (res.ok) {
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data?.success) {
+        if (data.settings) {
+          setDisplaySettings(data.settings);
+        }
         setSettingsNotice('Display settings saved live!');
         setTimeout(() => setSettingsNotice(null), 3000);
+      } else {
+        setDisplaySettings(prevSettings);
+        setSettingsNotice(`Error: ${data?.error || 'Failed to save settings'}`);
+        setTimeout(() => setSettingsNotice(null), 5000);
       }
     } catch (e) {
       console.error('Failed to update settings:', e);
+      setDisplaySettings(prevSettings);
+      setSettingsNotice('Error: Network error while saving settings');
+      setTimeout(() => setSettingsNotice(null), 5000);
     } finally {
       setSavingSettings(false);
     }
@@ -449,7 +461,13 @@ export default function AdminDashboardPage() {
                 <Sliders className="w-5 h-5 text-blue-400" />
                 <h3 className="text-sm font-bold text-white">Result Visibility & Assessment Settings</h3>
                 {settingsNotice && (
-                  <span className="text-xs font-semibold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/20 animate-pulse">
+                  <span
+                    className={`text-xs font-semibold px-2 py-0.5 rounded-full border ${
+                      settingsNotice.startsWith('Error:')
+                        ? 'text-rose-400 bg-rose-500/10 border-rose-500/20'
+                        : 'text-emerald-400 bg-emerald-500/10 border-emerald-500/20 animate-pulse'
+                    }`}
+                  >
                     {settingsNotice}
                   </span>
                 )}

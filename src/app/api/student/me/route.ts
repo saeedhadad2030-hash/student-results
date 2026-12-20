@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { getCurrentStudent } from '@/lib/server/auth';
-import { getStudentById, getDisplaySettings } from '@/lib/server/data-store';
+import { getStudentById, fetchDisplaySettings } from '@/lib/server/data-store';
 
 export const dynamic = 'force-dynamic';
 
@@ -11,7 +11,7 @@ export async function GET() {
       return NextResponse.json({ error: 'Unauthorized. Please login.' }, { status: 401 });
     }
 
-    const displaySettings = getDisplaySettings();
+    const displaySettings = await fetchDisplaySettings();
     if (!displaySettings.isPublished) {
       return NextResponse.json(
         { error: 'Results are currently under review by school administration.' },

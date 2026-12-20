@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentAdmin } from '@/lib/server/auth';
-import { setResultsPublished, isResultsPublished } from '@/lib/server/data-store';
+import { saveDisplaySettings } from '@/lib/server/data-store';
+
+export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
   const admin = await getCurrentAdmin();
@@ -10,10 +12,13 @@ export async function POST(req: NextRequest) {
 
   try {
     const { isPublished } = await req.json();
-    setResultsPublished(Boolean(isPublished));
-    return NextResponse.json({ success: true, isPublished: isResultsPublished() });
-  } catch (error) {
-    return NextResponse.json({ error: 'Failed to update publication status' }, { status: 500 });
+    const updated = await saveDisplaySettings({ isPublished: Boolean(isPublished) });
+    return NextResponse.json({ success: true, isPublished: updated.isPublished });
+  } catch (error: any) {
+    return NextResponse.json(
+      { success: false, error: error?.message || 'Failed to update publication status' },
+      { status: 500 }
+    );
   }
 }
 

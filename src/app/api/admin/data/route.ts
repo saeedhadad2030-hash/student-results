@@ -4,8 +4,7 @@ import {
   getAllStudents,
   getUnmatchedRecords,
   getMatchingStats,
-  isResultsPublished,
-  getDisplaySettings,
+  fetchDisplaySettings,
 } from '@/lib/server/data-store';
 
 export const dynamic = 'force-dynamic';
@@ -18,14 +17,17 @@ export async function GET() {
 
   const students = getAllStudents();
   const unmatched = getUnmatchedRecords();
-  const stats = getMatchingStats();
-  const displaySettings = getDisplaySettings();
+  const displaySettings = await fetchDisplaySettings();
+  const stats = {
+    ...getMatchingStats(),
+    isPublished: displaySettings.isPublished,
+  };
 
   return NextResponse.json({
     stats,
     students,
     unmatched,
-    isPublished: isResultsPublished(),
+    isPublished: displaySettings.isPublished,
     displaySettings,
   });
 }
