@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { lookupByLoginCode, fetchDisplaySettings } from '@/lib/server/data-store';
+import { lookupByLoginCodeAsync, fetchDisplaySettings } from '@/lib/server/data-store';
 import { createStudentToken, setAuthCookie, STUDENT_COOKIE_NAME, checkRateLimit } from '@/lib/server/auth';
 
 export const dynamic = 'force-dynamic';
@@ -30,7 +30,7 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const result = lookupByLoginCode(code);
+    const result = await lookupByLoginCodeAsync(code);
 
     if (result.status === 'not_found') {
       return NextResponse.json({ error: 'Invalid Login Code' }, { status: 401 });

@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { verifySecondaryLogin, fetchDisplaySettings } from '@/lib/server/data-store';
+import { verifySecondaryLoginAsync, fetchDisplaySettings } from '@/lib/server/data-store';
 import { createStudentToken, setAuthCookie, STUDENT_COOKIE_NAME, checkRateLimit } from '@/lib/server/auth';
 
 export const dynamic = 'force-dynamic';
@@ -33,7 +33,7 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const student = verifySecondaryLogin(code, year, birthDate || '');
+    const student = await verifySecondaryLoginAsync(code, year, birthDate || '');
 
     if (!student) {
       return NextResponse.json(

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentAdmin } from '@/lib/server/auth';
-import { addStudent } from '@/lib/server/data-store';
+import { createStudent } from '@/lib/server/data-store';
 
 export const dynamic = 'force-dynamic';
 
@@ -12,14 +12,20 @@ export async function POST(req: NextRequest) {
 
   try {
     const body = await req.json();
-    const result = addStudent(body);
+    const result = await createStudent(body);
     if (!result.success) {
-      return NextResponse.json({ error: result.error || 'Failed to add student' }, { status: 400 });
+      return NextResponse.json(
+        { error: result.error || 'Failed to add student' },
+        { status: result.status || 400 }
+      );
     }
     return NextResponse.json({ success: true, student: result.student });
   } catch (error: any) {
     console.error('Add student error:', error);
-    return NextResponse.json({ error: 'Server error adding student' }, { status: 500 });
+    return NextResponse.json(
+      { error: error?.message || 'Server error adding student' },
+      { status: 500 }
+    );
   }
 }
 

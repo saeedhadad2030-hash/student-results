@@ -67,6 +67,8 @@ export default function AdminDashboardPage() {
   const [editingStudent, setEditingStudent] = useState<StudentRecord | null>(null);
   const [editingTerm, setEditingTerm] = useState<string>('Final Examination');
   const [saveSuccess, setSaveSuccess] = useState(false);
+  const [saveError, setSaveError] = useState<string | null>(null);
+  const [savingStudent, setSavingStudent] = useState(false);
 
   // Add Student Modal state
   const [showAddModal, setShowAddModal] = useState(false);
@@ -94,7 +96,7 @@ export default function AdminDashboardPage() {
 
   const fetchAdminData = async () => {
     try {
-      const res = await fetch('/api/admin/data');
+      const res = await fetch('/api/admin/data', { cache: 'no-store' });
       if (res.status === 401) {
         router.push('/admin/login');
         return;
@@ -214,6 +216,10 @@ export default function AdminDashboardPage() {
       sub.percentage = null;
       sub.grade = null;
       sub.is_absent = true;
+    } else if (markVal.trim() === '') {
+      sub.percentage = null;
+      sub.grade = null;
+      sub.is_absent = false;
     }
 
     subs[idx] = sub;
@@ -263,7 +269,10 @@ export default function AdminDashboardPage() {
   };
 
   const handleSaveStudent = async () => {
-    if (!editingStudent) return;
+    if (!editingStudent || savingStudent) return;
+    setSavingStudent(true);
+    setSaveError(null);
+    setSaveSuccess(false);
     try {
       const res = await fetch('/api/admin/update-student', {
         method: 'POST',
@@ -274,16 +283,23 @@ export default function AdminDashboardPage() {
         }),
       });
 
-      if (res.ok) {
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data?.success) {
+        const saved: StudentRecord = data.student || editingStudent;
         setSaveSuccess(true);
         setTimeout(() => setSaveSuccess(false), 3000);
-        // Refresh local student record
+        setEditingStudent(saved);
         setStudents((prev) =>
-          prev.map((s) => (s.id === editingStudent.id ? editingStudent : s))
+          prev.map((s) => (s.id === saved.id ? saved : s))
         );
+      } else {
+        setSaveError(data?.error || 'Failed to save changes to database.');
       }
     } catch (err) {
       console.error(err);
+      setSaveError('Network error while saving changes. Please try again.');
+    } finally {
+      setSavingStudent(false);
     }
   };
 
@@ -832,6 +848,8 @@ export default function AdminDashboardPage() {
                             <div className="flex items-center justify-end gap-1.5">
                               <button
                                 onClick={() => {
+                                  setSaveSuccess(false);
+                                  setSaveError(null);
                                   setEditingStudent(s);
                                   setEditingTerm(displaySettings.activeTerm);
                                 }}
@@ -1200,6 +1218,13 @@ export default function AdminDashboardPage() {
               </div>
             )}
 
+            {saveError && (
+              <div className="mb-4 p-3 bg-rose-500/10 border border-rose-500/30 rounded-xl text-xs text-rose-300 flex items-center gap-2">
+                <AlertTriangle className="w-4 h-4 flex-shrink-0" />
+                <span>{saveError}</span>
+              </div>
+            )}
+
             <div className="space-y-4 max-h-[70vh] overflow-y-auto pr-1">
               {/* Identity Details */}
               <div className="p-3.5 bg-slate-950 border border-slate-800 rounded-2xl space-y-3">
@@ -1409,10 +1434,11 @@ export default function AdminDashboardPage() {
               </button>
               <button
                 onClick={handleSaveStudent}
-                className="px-5 py-2 bg-blue-600 hover:bg-blue-500 text-white rounded-xl text-xs font-semibold flex items-center gap-1.5"
+                disabled={savingStudent}
+                className="px-5 py-2 bg-blue-600 hover:bg-blue-500 disabled:opacity-60 disabled:cursor-not-allowed text-white rounded-xl text-xs font-semibold flex items-center gap-1.5"
               >
                 <Save className="w-3.5 h-3.5" />
-                <span>Save Changes</span>
+                <span>{savingStudent ? 'Saving...' : 'Save Changes'}</span>
               </button>
             </div>
           </div>

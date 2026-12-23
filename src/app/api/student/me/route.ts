@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { getCurrentStudent } from '@/lib/server/auth';
-import { getStudentById, fetchDisplaySettings } from '@/lib/server/data-store';
+import { fetchStudentById, fetchDisplaySettings } from '@/lib/server/data-store';
 
 export const dynamic = 'force-dynamic';
 
@@ -19,7 +19,7 @@ export async function GET() {
       );
     }
 
-    const student = getStudentById(session.studentId);
+    const student = await fetchStudentById(session.studentId);
     if (!student) {
       return NextResponse.json({ error: 'Student record not found.' }, { status: 404 });
     }

@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getCurrentAdmin } from '@/lib/server/auth';
-import { updateStudent, getStudentById } from '@/lib/server/data-store';
+import { saveStudentUpdates } from '@/lib/server/data-store';
+
+export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
   const admin = await getCurrentAdmin();
@@ -14,16 +16,21 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Missing student ID or updates' }, { status: 400 });
     }
 
-    const success = updateStudent(id, updates);
-    if (!success) {
-      return NextResponse.json({ error: 'Student not found' }, { status: 404 });
+    const result = await saveStudentUpdates(id, updates);
+    if (!result.success) {
+      return NextResponse.json(
+        { error: result.error || 'Failed to update student' },
+        { status: result.status || 400 }
+      );
     }
 
-    const updated = getStudentById(id);
-    return NextResponse.json({ success: true, student: updated });
-  } catch (error) {
+    return NextResponse.json({ success: true, student: result.student });
+  } catch (error: any) {
     console.error('Update student error:', error);
-    return NextResponse.json({ error: 'Failed to update student' }, { status: 500 });
+    return NextResponse.json(
+      { error: error?.message || 'Failed to update student' },
+      { status: 500 }
+    );
   }
 }
 
