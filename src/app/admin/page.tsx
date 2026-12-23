@@ -246,19 +246,12 @@ export default function AdminDashboardPage() {
         grade: null,
         is_absent: true,
       };
-    } else if (absCount > 0) {
-      updatedOverall = {
-        ...termData.overall,
-        total_marks: 'Not Available',
-        percentage: null,
-        grade: null,
-        is_absent: false,
-      };
     } else {
-      const overallPct = Math.round((total / maxTotal) * 100);
+      const cleanTotal = Number(total.toFixed(2));
+      const overallPct = Math.round((cleanTotal / maxTotal) * 100);
       updatedOverall = {
         ...termData.overall,
-        total_marks: String(total),
+        total_marks: String(cleanTotal),
         percentage: `${overallPct}%`,
         grade: calculateGradeFromPercent(overallPct),
         is_absent: false,

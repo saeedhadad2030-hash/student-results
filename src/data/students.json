@@ -3986,7 +3986,7 @@
       "is_error": false
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:24:56.343Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -4068,10 +4068,10 @@
           }
         ],
         "overall": {
-          "total_marks": "Not Available",
+          "total_marks": "102",
           "max_total": 135,
-          "percentage": null,
-          "grade": null,
+          "percentage": "76%",
+          "grade": "B",
           "is_absent": false,
           "is_error": false
         }
@@ -7910,15 +7910,15 @@
       }
     ],
     "overall": {
-      "total_marks": "Not Available",
+      "total_marks": "Absent",
       "max_total": 125,
-      "percentage": "-",
-      "grade": "-",
+      "percentage": "Absent",
+      "grade": "Absent",
       "is_absent": true,
       "is_error": false
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:24:56.343Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -7956,10 +7956,10 @@
           }
         ],
         "overall": {
-          "total_marks": "Not Available",
+          "total_marks": "Absent",
           "max_total": 125,
-          "percentage": "-",
-          "grade": "-",
+          "percentage": "Absent",
+          "grade": "Absent",
           "is_absent": true,
           "is_error": false
         }
@@ -8522,7 +8522,7 @@
       "is_error": false
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:24:56.343Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -8604,10 +8604,10 @@
           }
         ],
         "overall": {
-          "total_marks": "Not Available",
+          "total_marks": "99",
           "max_total": 145,
-          "percentage": null,
-          "grade": null,
+          "percentage": "68%",
+          "grade": "C",
           "is_absent": false,
           "is_error": false
         }
@@ -8673,7 +8673,7 @@
       "is_error": false
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:24:56.343Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -8755,10 +8755,10 @@
           }
         ],
         "overall": {
-          "total_marks": "Not Available",
+          "total_marks": "86",
           "max_total": 145,
-          "percentage": null,
-          "grade": null,
+          "percentage": "59%",
+          "grade": "D",
           "is_absent": false,
           "is_error": false
         }
@@ -8977,7 +8977,7 @@
       "is_error": false
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:24:56.343Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -9059,10 +9059,10 @@
           }
         ],
         "overall": {
-          "total_marks": "Not Available",
+          "total_marks": "76",
           "max_total": 145,
-          "percentage": null,
-          "grade": null,
+          "percentage": "52%",
+          "grade": "E",
           "is_absent": false,
           "is_error": false
         }
@@ -9883,7 +9883,7 @@
       "is_error": false
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:24:56.343Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -9965,10 +9965,10 @@
           }
         ],
         "overall": {
-          "total_marks": "Not Available",
+          "total_marks": "122",
           "max_total": 145,
-          "percentage": null,
-          "grade": null,
+          "percentage": "84%",
+          "grade": "B",
           "is_absent": false,
           "is_error": false
         }
@@ -10630,15 +10630,15 @@
       }
     ],
     "overall": {
-      "total_marks": "Not Available",
+      "total_marks": "85.25",
       "max_total": 125,
-      "percentage": "-",
-      "grade": "-",
-      "is_absent": true,
+      "percentage": "68%",
+      "grade": "C",
+      "is_absent": false,
       "is_error": false
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:24:56.343Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -10676,11 +10676,11 @@
           }
         ],
         "overall": {
-          "total_marks": "Not Available",
+          "total_marks": "85.25",
           "max_total": 125,
-          "percentage": "-",
-          "grade": "-",
-          "is_absent": true,
+          "percentage": "68%",
+          "grade": "C",
+          "is_absent": false,
           "is_error": false
         }
       },
@@ -18647,7 +18647,7 @@
       "is_error": false
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:24:56.343Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -18729,10 +18729,10 @@
           }
         ],
         "overall": {
-          "total_marks": "Not Available",
+          "total_marks": "210",
           "max_total": 255,
-          "percentage": null,
-          "grade": null,
+          "percentage": "82%",
+          "grade": "B",
           "is_absent": false,
           "is_error": false
         }
@@ -19855,7 +19855,7 @@
       "is_error": false
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:24:56.343Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -19937,10 +19937,10 @@
           }
         ],
         "overall": {
-          "total_marks": "Not Available",
+          "total_marks": "221",
           "max_total": 255,
-          "percentage": null,
-          "grade": null,
+          "percentage": "87%",
+          "grade": "A",
           "is_absent": false,
           "is_error": false
         }
@@ -20928,7 +20928,7 @@
       "is_error": true
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:24:56.343Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -21034,10 +21034,10 @@
           }
         ],
         "overall": {
-          "total_marks": "Not Available",
+          "total_marks": "112",
           "max_total": 255,
-          "percentage": null,
-          "grade": null,
+          "percentage": "44%",
+          "grade": "E",
           "is_absent": false,
           "is_error": false
         }
@@ -25322,10 +25322,10 @@
       "percentage": "Absent",
       "grade": "Absent",
       "is_absent": true,
-      "is_error": true
+      "is_error": false
     },
     "is_published": true,
-    "updated_at": "2026-12-19T15:55:00Z",
+    "updated_at": "2026-12-23T15:25:41.638Z",
     "terms": {
       "Mid-term Examination": {
         "subjects": [
@@ -25384,7 +25384,7 @@
           "percentage": "Absent",
           "grade": "Absent",
           "is_absent": true,
-          "is_error": true
+          "is_error": false
         }
       },
       "Final Examination": {
